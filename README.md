@@ -1,3 +1,10 @@
+npx tsx src/ts-oop-practice/task1-library/index.ts 
+
+npx tsx src/ts-oop-practice/task2-bank/index.ts 
+
+npx tsx src/ts-oop-practice/task3-payroll/index.ts 
+
+
 #task1
 
 <img width="1341" height="958" alt="image" src="https://github.com/user-attachments/assets/5d0acc4e-fb24-4e50-b1e0-6536ef1cceec" />
